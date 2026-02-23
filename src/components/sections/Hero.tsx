@@ -1,0 +1,78 @@
+"use client";
+
+import React from "react";
+import Image from "next/image";
+import Link from "next/link";
+import { cn } from "@/lib/utils";
+import { DotPattern } from "../ui/dot-pattern";
+
+const Hero = () => {
+  return (
+    <section className="relative container mx-auto">
+
+      {/* Hero Content
+      <div className="absolute  mt-4 left-1/2 top-0 -translate-x-1/2 w-[80%] h-full pointer-events-none -z-10">
+        <DotPattern
+          glow={true}
+          className={cn(
+            "text-[#2563EB] opacity-50 mask-[radial-gradient(300px_circle_at_center,transparent,white)]",
+          )}
+        />
+      </div> */}
+
+      <div className="relative flex flex-col lg:flex-row justify-between pt-14 md:pt-18 lg:pt-28 xl:pt-32 pb-16 lg:pb-24 xl:pb-32 2xl:pb-36">
+        {/* Left Side */}
+        <div className="relative z-10 w-full flex flex-col items-start ">
+          <div className="bg-pillBg/40 px-8 py-2 rounded-full mb-5">
+            <p className="font-inter font-medium text-[12px] lg:text-[14px] text-pillText">
+              Fast · Reliable · Scalable
+            </p>
+          </div>
+          <h1 className="font-sans font-semibold text-4xl md:text-5xl lg:text-[56px] lg:max-w-[90%]  text-foreground mb-6 md:leading-[1.2] ">
+            Web Development & Graphic Design for Modern Brands
+          </h1>
+          <p className=" text-[16px] md:text-[17px] lg:text-[19px] max-w-[90%] font-inter font-normal mb-4 lg:mb-8 text-foreground">
+            We help startups and small businesses build fast, modern websites
+            and visuals that convert visitors into customers.
+          </p>
+          <div className="flex flex-row gap-4 lg:gap-6 mb-8">
+            <Link href="/start-project">
+              <button className="font-inter font-semibold text-[16px] bg-primary hover:bg-primary-hover shadow-sm shadow-black/40 text-white px-10 lg:px-16 py-3 rounded-md transition-colors duration-100">
+                Start Project
+              </button>
+            </Link>
+            <Link href="/view-works">
+              <button className="font-inter font-semibold text-[16px] border border-[#A78BFA]  px-6 lg:px-8 py-3 rounded-md  hover:text-white transition-colors duration-100">
+                View Works
+              </button>
+            </Link>
+          </div>
+          <p className="text-sm italic text-foreground/60 mb-8">
+            * Get a free project estimate in under 24 hours.
+             No commitment required.
+             </p>
+            <div className="flex flex-row">
+               <div className="flex flex-row items-center gap-2">
+                    <Image src="/icons/project-launch.png" alt="Client 1" width={100} height={50} 
+                    className="h-8 w-8" />
+                     <p className="text-md text-foreground/90">Project Launch</p>
+                  </div>
+              <div>
+                
+               </div>
+                <div>
+                
+               </div>
+            </div>
+
+        </div>
+        {/* Right Side */}
+<div className="relative z-10 w-full flex flex-col items-center ">
+
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Hero;
