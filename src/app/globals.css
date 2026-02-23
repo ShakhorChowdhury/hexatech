@@ -9,8 +9,11 @@
   --primary: #6D28D9;
   --primary-hover: #5B21B6;
   --primary-active: #1E40AF;
+  --hover-text: #6D28D9;
   --pillBg: #622BD3;
-  --pillText: #6d2fe9;
+  --pillText: #493e5e;
+  --heroDivider: black;
+  --logo: url('/icons/logo-white.png');
 
   /* UI Neutrals */
   --muted: #E5E7EB;
@@ -26,8 +29,11 @@
   --primary: #6D28D9;
   --primary-hover: #5B21B6;
   --primary-active: #1D4ED8;
+   --hover-text: #aa8ed6;
   --pillBg: #622BD3;
   --pillText: #fff;
+  --heroDivider: white;
+  --logo: url('/icons/logo-black.png');
 
   /* UI Neutrals */
   --muted: #27272A;
@@ -41,15 +47,19 @@
   --color-primary: var(--primary);
   --color-primary-hover: var(--primary-hover);
   --color-primary-active: var(--primary-active);
+  --color-hoverText: var(--hover-text);
 
   --color-pillBg: var(--pillBg);
   --color-pillText: var(--pillText);
   --color-muted: var(--muted);
   --color-border: var(--border);
+  --color-heroDivider: var(--heroDivider);
+  --logo: var(--logo);
 
   --font-sans: var(--font-public-sans);
   --font-inter: var(--font-inter);
   --font-mono: var(--font-jetbrains-mono);
+  --font-logo: var(--font-allerta-stencil);
   --cta-bg: var(--primary);
   
 }

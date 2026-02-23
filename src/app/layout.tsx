@@ -1,8 +1,14 @@
 import type { Metadata } from "next";
-import { Public_Sans, Inter, JetBrains_Mono } from "next/font/google";
+import { Public_Sans, Inter, JetBrains_Mono, Allerta_Stencil } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import { ThemeProvider } from "@/components/theme-provider";
+
+const allertaStencil = Allerta_Stencil({
+  variable: "--font-allerta-stencil",
+  subsets: ["latin"],
+  weight: "400",
+});
 
 const publicSans = Public_Sans({
   variable: "--font-public-sans",
@@ -32,7 +38,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${publicSans.variable} ${inter.variable} ${jetBrainsMono.variable} antialiased`}
+        className={`${publicSans.variable} ${inter.variable} ${jetBrainsMono.variable} ${allertaStencil.variable} antialiased`}
       >
         <ThemeProvider
           attribute="class"

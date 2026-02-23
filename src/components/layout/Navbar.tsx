@@ -16,28 +16,17 @@ const Navbar = () => {
 
   return (
     <nav className="bg-background text-(--text) ">
-      <div className="relative mx-auto flex min-h-24 max-w-400 items-center justify-between px-6">
+      <div className="relative mx-auto flex min-h-24 xl:max-w-335 2xl:max-w-400 items-center justify-between px-6">
         {/* Logo */}
-        <Link
-          href="/"
-          className="flex items-center font-mono text-2xl md:text-3xl lg:text-4xl font-medium tracking-wide text-foreground"
-        >
-          <Image
-            src="/icons/logo-light.png"
-            alt="Hexatech Logo"
-            width={512}
-            height={512}
-            className="h-14 w-12 mr-2 inline-block dark:hidden"
-          />
-          <Image
-            src="/icons/logo-dark.png"
-            alt="Hexatech Logo"
-            width={512}
-            height={512}
-            className="h-14 w-12 mr-2 hidden dark:inline-block"
-          />
-          <p>HEXATECH</p>
-        </Link>
+<Link href="/" className="flex items-center gap-2">
+  <span
+    className="h-12 w-12 bg-[image:var(--logo)] bg-contain bg-center bg-no-repeat"
+    aria-hidden
+  />
+  <span className="font-logo text-2xl md:text-3xl lg:text-4xl font-medium tracking-wide text-foreground">
+    HEXATECH
+  </span>
+</Link>
 
         {/* Desktop CTA and Nav */}
         <div className="hidden lg:flex items-center gap-4">
