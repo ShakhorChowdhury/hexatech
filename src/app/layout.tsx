@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
-import { Public_Sans, Inter, JetBrains_Mono, Allerta_Stencil } from "next/font/google";
+import {
+  Public_Sans,
+  Inter,
+  JetBrains_Mono,
+  Allerta_Stencil,
+} from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import { ThemeProvider } from "@/components/theme-provider";

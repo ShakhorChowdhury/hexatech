@@ -1,0 +1,120 @@
+'use client';
+
+import React, { useRef } from 'react';
+import { motion, useScroll, useSpring } from 'framer-motion';
+import Image from 'next/image';
+
+interface Step {
+  title: string;
+  description: string;
+  image: string;
+}
+
+const steps: Step[] = [
+  {
+    title: "1. The Scope",
+    description: "Send us your project details. We review your goals and provide a fixed price and timeline within 24 hours.",
+    image: "/email.png"
+},
+  {
+    title: "2. Design First",
+    description: "We build your brand identity and UI in Figma. You approve the visuals before we write a single line of code.",
+    image: "/design.png"
+},
+  {
+    title: "3. The Build",
+    description: "Our small team develops your site. You get a private link to watch the progress in real-time.",
+    image: "/work.png"
+},
+  {
+    title: "4. Delivery",
+    description: "We go live, hand over all source files, and provide a video guide on how to manage your new site.",
+    image: "/4.jpg"
+}
+];
+
+export default function Process() {
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ["start center", "end center"],
+  });
+
+  const scaleProgress = useSpring(scrollYProgress, {
+    stiffness: 100,
+    damping: 30,
+    restDelta: 0.001
+  });
+
+  return (
+    <section ref={containerRef} className="py-24 px-6 overflow-hidden">
+      <div className="container mx-auto">
+        <h2 className="text-5xl font-sans font-semibold mb-20 text-slate-900 text-center">How We Work</h2>
+
+        <div className="relative">
+          {/* --- DESKTOP LINE (Horizontal) --- */}
+          <div className="hidden md:block absolute top-[20px] left-0 w-full h-[3px] bg-slate-200" />
+          <motion.div
+            className="hidden md:block absolute top-[20px] left-0 w-full h-[3px] bg-[#863ff1] origin-left z-10"
+            style={{ scaleX: scaleProgress }}
+          />
+
+          {/* --- MOBILE LINE (Vertical) --- */}
+          <div className="md:hidden absolute left-[19px] top-0 w-[3px] h-full bg-slate-200" />
+          <motion.div
+            className="md:hidden absolute left-[19px] top-0 w-[3px] h-full bg-[#5B21B6] origin-top z-10"
+            style={{ scaleY: scaleProgress }}
+          />
+
+          {/* --- CARDS GRID --- */}
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 relative ">
+            {steps.map((step, index) => (
+              <div key={index} className="relative pl-12 md:pl-0 md:pt-16">
+                
+                {/* DOT / INDICATOR */}
+                <div className="absolute left-0 top-0 md:left-0 w-10 h-10 rounded-full border-4 border-slate-50 bg-white shadow-sm z-20 flex items-center justify-center">
+                  <motion.div 
+                    className="w-4 h-4 rounded-full bg-[#5B21B6]"
+                    initial={{ scale: 0 }}
+                    whileInView={{ scale: 1 }}
+                    viewport={{ once: false, margin: "-50px" }}
+                  />
+                </div>
+
+                {/* THE CARD */}
+<motion.div 
+  initial={{ opacity: 0, y: 30 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.5, delay: index * 0.1 }}
+  className="bg-white rounded-2xl h-full flex flex-col min-h-[350px] border border-slate-200 shadow-sm hover:shadow-md transition-shadow duration-300"
+>
+
+  <div className="w-full object-contain h-60 rounded-xl mb-4 overflow-hidden relative">
+    
+<Image 
+    src={step.image} 
+    alt={step.title}
+    fill 
+    className="object-contain transition-transform duration-500 hover:scale-105"
+  />
+  </div>
+<div className='py-6'>
+    <h3 className="font-sans text-2xl px-6 font-bold text-slate-900/80 mb-4">
+    {step.title}
+  </h3>
+
+  {/* 3. TEXT DESCRIPTION */}
+  <p className="font-inter text-slate-600 px-6 text-base leading-relaxed flex-grow">
+    {step.description}
+  </p>
+  </div>
+</motion.div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

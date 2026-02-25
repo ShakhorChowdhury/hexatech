@@ -6,8 +6,9 @@ import Image from "next/image";
 import { ThemeToggle } from "@/components/ui/theme-toggle";
 
 const navLinks = [
+    { href: "/about", label: "About" },
   { href: "/services", label: "Service" },
-  { href: "/about", label: "About" },
+
   { href: "/work", label: "Work" },
 ];
 
@@ -16,7 +17,7 @@ const Navbar = () => {
 
   return (
     <nav className="bg-background text-(--text) ">
-      <div className="relative mx-auto flex min-h-24 xl:max-w-335 2xl:max-w-400 items-center justify-between px-6">
+      <div className="relative mx-auto flex min-h-24 xl:max-w-335 2xl:max-w-400 items-center justify-between px-2 md:px-6">
         {/* Logo */}
 <Link href="/" className="flex items-center gap-2">
   <span
