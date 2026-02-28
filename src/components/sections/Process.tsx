@@ -29,7 +29,7 @@ const steps: Step[] = [
   {
     title: "4. Delivery",
     description: "We go live, hand over all source files, and provide a video guide on how to manage your new site.",
-    image: "/4.jpg"
+    image: "/complete.png"
 }
 ];
 
@@ -48,29 +48,30 @@ export default function Process() {
   });
 
   return (
-    <section ref={containerRef} className="py-24 px-6 overflow-hidden">
-      <div className="container mx-auto">
-        <h2 className="text-5xl font-sans font-semibold mb-20 text-slate-900 text-center">How We Work</h2>
+    <section ref={containerRef} className="py-24 px-6 overflow-hidden overflow-y-hidden mb-42">
+      <div className="container mx-auto flex flex-col items-center">
+        <div className="text-base px-8 py-1 rounded-full bg-[#7C3AED] font-sans font-normal mb-6 text-white text-center">How We Work</div>
+        <p className="text-slate-800 text-2xl max-w-3xl text-center mb-20">Our process is simple and transparent. We work with you every step of the way to deliver a product that exceeds expectations.</p>
 
         <div className="relative">
           {/* --- DESKTOP LINE (Horizontal) --- */}
-          <div className="hidden md:block absolute top-[20px] left-0 w-full h-[3px] bg-slate-200" />
+          <div className="hidden lg:block absolute top-[20px] left-0 w-full h-[3px] bg-slate-200" />
           <motion.div
-            className="hidden md:block absolute top-[20px] left-0 w-full h-[3px] bg-[#863ff1] origin-left z-10"
+            className="hidden lg:block absolute top-[20px] left-0 w-full h-[3px] bg-[#863ff1] origin-left z-10"
             style={{ scaleX: scaleProgress }}
           />
 
           {/* --- MOBILE LINE (Vertical) --- */}
-          <div className="md:hidden absolute left-[19px] top-0 w-[3px] h-full bg-slate-200" />
+          <div className="lg:hidden absolute left-[19px] top-0 w-[3px] h-full bg-slate-200" />
           <motion.div
-            className="md:hidden absolute left-[19px] top-0 w-[3px] h-full bg-[#5B21B6] origin-top z-10"
+            className="lg:hidden absolute left-[19px] top-0 w-[3px] h-full bg-[#5B21B6] origin-top z-10"
             style={{ scaleY: scaleProgress }}
           />
 
           {/* --- CARDS GRID --- */}
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 relative ">
+          <div className="grid grid-cols-1 lg:grid-cols-4 gap-8 relative ">
             {steps.map((step, index) => (
-              <div key={index} className="relative pl-12 md:pl-0 md:pt-16">
+              <div key={index} className="relative pl-12 lg:pl-0 lg:pt-16">
                 
                 {/* DOT / INDICATOR */}
                 <div className="absolute left-0 top-0 md:left-0 w-10 h-10 rounded-full border-4 border-slate-50 bg-white shadow-sm z-20 flex items-center justify-center">

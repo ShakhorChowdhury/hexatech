@@ -78,12 +78,16 @@ export default function PortfolioMasonry() {
   }, []);
 
   return (
-    <div className="min-h-screen container mx-auto ">
+    <div className="min-h-screen container mx-auto mb-8 px-4 xl:px-0">
 
 
-      <div className=" mx-auto">
-        <h2 className="font-sans font-semibold text-5xl text-slate-900 mb-6 text-center ">Featured Projects</h2>
-        <p className="text-center font-inter  text-slate-900 max-w-2xl mx-auto  mb-16">Explore our portfolio of innovative projects across web development, graphic design, and digital marketing.</p>
+      <div className="flex flex-col items-start">
+      
+        <div className="lg:flex items-center justify-center lg:gap-8 mb-16">
+        <h2 className="font-sans font-semibold text-5xl text-slate-900 text-start ">Featured Projects</h2>
+        <div className="hidden lg:block h-12 w-0.5 bg-purple-500/50 "></div>
+        <p className="text-start font-inter text-lg text-black max-w-xl  ">Explore our portfolio of innovative projects across web development, graphic design, and digital marketing.</p>
+        </div>
         {/* --- Masonry Grid --- */}
         <div className="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
           {projects.map((project) => (

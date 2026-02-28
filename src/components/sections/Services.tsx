@@ -34,11 +34,11 @@ const services: Service[] = [
 
 export default function ServiceSection() {
   return (
-    <section className="overflow-x-hidden py-24 relative min-h-[100vh] flex items-center px-6 md:px-12 lg:px-20 mb-16 bg-[#1C0333]">
+    <section className="overflow-x-hidden py-24 relative min-h-screen flex items-center px-6 md:px-12 lg:px-20 mb-16 bg-[#1C0333]">
       
-      <div className="absolute -top-10 z-0 -right-10 w-120 h-120 bg-purple-500/5 rounded-bl-full  animate-float" />
-     <div className="absolute -top-10 z-0 -right-10 w-180 h-180 bg-purple-500/5 rounded-bl-full  animate-float" />
-     <div className="absolute -top-10 z-0 -right-10 w-240 h-240 bg-purple-500/5 rounded-bl-full  animate-float" />
+      <div className="absolute -top-10 z-0 -right-10 w-120 h-100 bg-purple-500/5 rounded-bl-full  animate-float" />
+     <div className="absolute -top-10 z-0 -right-10 w-180 h-160 bg-purple-500/5 rounded-bl-full  animate-float" />
+     <div className="absolute -top-10 z-0 -right-10 w-240 h-220 bg-purple-500/5 rounded-bl-full  animate-float" />
      
      
       <div className=" container  mx-auto flex flex-col lg:flex-row gap-16 items-start">

@@ -25,7 +25,7 @@ export default function CloserJourneySplit() {
   return (
     <section ref={containerRef} className="relative h-[400vh] ">
 
-        <h1>How We Work</h1>
+        <div>How We Work</div>
       
       <div className="sticky top-0 h-screen flex justify-center overflow-hidden">
        

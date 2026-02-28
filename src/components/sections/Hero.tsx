@@ -29,8 +29,8 @@ const Hero = () => {
       <div className="container mx-auto flex flex-col lg:flex-row justify-between lg:px-4 xl:px-0 pt-14 md:pt-18 lg:pt-28 xl:pt-32 pb-16 lg:pb-24 xl:pb-32 2xl:pb-36">
         {/* Left Side */}
         <div className="w-full flex flex-col items-center mb-16 lg:mb-0 lg:items-start ">
-          <div className="bg-pillBg/40 px-8 py-2 rounded-full mb-5">
-            <p className="font-inter font-medium text-[12px] lg:text-[14px] text-pillText">
+          <div className="bg-[#7C3AED] px-8 py-2 rounded-full mb-5">
+            <p className="font-inter font-medium text-[12px] lg:text-[14px] text-white">
               Fast · Reliable · Scalable
             </p>
           </div>
