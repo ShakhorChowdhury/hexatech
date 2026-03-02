@@ -34,18 +34,18 @@ const services: Service[] = [
 
 export default function ServiceSection() {
   return (
-    <section className="overflow-x-hidden py-24 relative min-h-screen flex items-center px-6 md:px-12 lg:px-20 mb-16 bg-[#1C0333]">
+    <section className="overflow-x-hidden py-26 relative flex px-6 md:px-12 lg:px-20 mb-16 bg-[#1C0333]">
       
-      <div className="absolute -top-10 z-0 -right-10 w-120 h-100 bg-purple-500/5 rounded-bl-full  animate-float" />
-     <div className="absolute -top-10 z-0 -right-10 w-180 h-160 bg-purple-500/5 rounded-bl-full  animate-float" />
-     <div className="absolute -top-10 z-0 -right-10 w-240 h-220 bg-purple-500/5 rounded-bl-full  animate-float" />
+      <div className="absolute -top-10 z-0 -right-10 w-100 h-80 bg-purple-500/5 rounded-bl-full animate-float" />
+     <div className="absolute -top-10 z-0 -right-10 w-140 h-120 bg-purple-500/5 rounded-bl-full animate-float" />
+     <div className="absolute -top-10 z-0 -right-10 w-180 h-160 bg-purple-500/5 rounded-bl-full animate-float" />
      
      
       <div className=" container  mx-auto flex flex-col lg:flex-row gap-16 items-start">
     
 
         {/* --- Left Side: Content --- */}
-        <div className="w-full lg:w-2/5 lg:sticky lg:top-32">
+        <div className="w-full lg:w-2/5 lg:sticky lg:top-">
           <motion.span 
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}

@@ -37,7 +37,7 @@ const Hero = () => {
           <h1 className="font-sans font-semibold text-center lg:text-start text-4xl md:text-5xl xl:text-[56px] lg:max-w-[90%]  text-foreground mb-6 md:leading-[1.2] ">
             Web Development & Graphic Design for Modern Brands
           </h1>
-          <p className=" text-[16px] md:text-[17px] leading-6 lg:leading-8 text-center lg:text-start xl:text-[19px] max-w-[90%] font-inter font-normal mb-8 text-foreground">
+          <p className=" text-[14px] md:text-[17px] leading-6 lg:leading-8 text-center lg:text-start xl:text-[19px] max-w-[90%] font-inter font-normal mb-8 text-foreground">
             We help startups and small businesses build fast, modern websites
             and visuals that convert visitors into customers.
           </p>
@@ -53,12 +53,12 @@ const Hero = () => {
               </button>
             </Link>
           </div>
-          <p className="text-sm italic text-foreground/60 mb-12 text-center lg:text-start">
+          <p className="text-xs w-[80%] italic text-foreground/60 mb-12 text-center lg:text-start">
             * Get a free project estimate in under 24 hours.
              No commitment required.
              </p>                     
             <div className="flex flex-row xl:w-2xl items-center justify-center text-center lg:text-start mx-2 lg:mx-0 py-4 md:border-t border-black/10 gap-2 xl:gap-6 font-sans bg-gray-300/5 md:shadow-md  lg:p-4 rounded-lg">
-               <div className="flex flex-col lg:flex-row items-center gap-2">
+               <div className="flex flex-col lg:flex-row items-center gap-2 px-4 lg:px-0">
                     <Image src="/icons/project-launch.png" alt="Client 1" width={100} height={50} 
                     className="h-8 w-8" />
                      <p className="text-xs lg:text-sm font-semibold text-foreground/60">Rapid Deployment</p>
@@ -90,7 +90,7 @@ const Hero = () => {
         </div>
         {/* Right Side */}
 <div className=" w-full flex items-center md:justify-center">
-             <Image src="/hero-image.svg" alt="Hero Image" width={600} height={400} className="w-full max-w-[600px] h-auto" />
+             <Image src="/hero-image.svg" alt="Hero Image" width={600} height={400} className="w-full md:w-[500px] lg:w-[full] max-w-[600px] h-auto" />
         </div>
       </div>
     </section>
