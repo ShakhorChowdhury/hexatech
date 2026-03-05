@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import {
+  Manrope,
   Public_Sans,
   Inter,
   JetBrains_Mono,
@@ -8,6 +9,12 @@ import {
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import { ThemeProvider } from "@/components/theme-provider";
+
+const manrope = Manrope({
+  variable: "--font-manrope",
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+});
 
 const allertaStencil = Allerta_Stencil({
   variable: "--font-allerta-stencil",
@@ -43,7 +50,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${publicSans.variable} ${inter.variable} ${jetBrainsMono.variable} ${allertaStencil.variable} antialiased`}
+        className={`${publicSans.variable} ${manrope.variable} ${inter.variable} ${jetBrainsMono.variable} ${allertaStencil.variable} antialiased`}
       >
         <ThemeProvider
           attribute="class"

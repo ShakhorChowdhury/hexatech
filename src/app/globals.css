@@ -60,6 +60,7 @@ html {
   --color-heroDivider: var(--heroDivider);
   --logo: var(--logo);
 
+  --font-manrope: var(--font-manrope);
   --font-sans: var(--font-public-sans);
   --font-inter: var(--font-inter);
   --font-mono: var(--font-jetbrains-mono);

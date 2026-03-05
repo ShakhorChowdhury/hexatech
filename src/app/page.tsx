@@ -6,6 +6,7 @@ import ServiceSection from "@/components/sections/Services";
 import Process from "@/components/sections/Process";
 import CtaBanner from "@/components/sections/ctaBanner";
 import Footer from "@/components/layout/Footer";
+import CtaBanner2 from "@/components/sections/ctaBanner2";
 
 export default function Home() {
   return (
@@ -15,7 +16,8 @@ export default function Home() {
       <ServiceSection />
       <Process />
       <Project/>
-      <CtaBanner />
+     {/* <CtaBanner /> */} 
+      <CtaBanner2 />
       <Footer/>
     </div>
   );
