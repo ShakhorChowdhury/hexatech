@@ -10,15 +10,13 @@ import CtaBanner2 from "@/components/sections/ctaBanner2";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen flex-col">
-      <Navbar />
+    <div className="flex flex-col">
       <Hero />
       <ServiceSection />
       <Process />
       <Project/>
      {/* <CtaBanner /> */} 
       <CtaBanner2 />
-      <Footer/>
     </div>
   );
 }

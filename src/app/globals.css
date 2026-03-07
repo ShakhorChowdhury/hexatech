@@ -17,7 +17,7 @@ html {
   --pillBg: #622BD3;
   --pillText: #493e5e;
   --heroDivider: black;
-  --logo: url('/icons/logo-white.png');
+  --logo: url('/icons/hexatech-1.svg');
 
   /* UI Neutrals */
   --muted: #E5E7EB;
@@ -37,7 +37,7 @@ html {
   --pillBg: #622BD3;
   --pillText: #fff;
   --heroDivider: white;
-  --logo: url('/icons/logo-black.png');
+  --logo: url('/icons/hexatech-1.svg');
 
   /* UI Neutrals */
   --muted: #27272A;

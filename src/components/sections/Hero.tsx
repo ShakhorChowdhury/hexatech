@@ -42,8 +42,19 @@ const imageAnim: Variants = {
 const Hero = () => {
   return (
     <section className="relative mb-12">
+      <div
+        className="absolute inset-0 -z-10"
+        style={{
+          backgroundColor: "#ffffff",
+          opacity: 0.05,
+          backgroundImage: `
+        linear-gradient(#e390f7 2.3px, transparent 2.3px),
+        linear-gradient(to right, #e390f7 2.3px, #ffffff 2.3px)
+      `,
+          backgroundSize: "128px 128px",
+        }}
+      />
       <div className="container mx-auto flex flex-col lg:flex-row justify-between lg:px-4 xl:px-0 pt-14 md:pt-18 lg:pt-28 xl:pt-32 pb-16 lg:pb-24 xl:pb-32 2xl:pb-36">
-        
         {/* Left */}
         <motion.div
           variants={container}
@@ -51,7 +62,10 @@ const Hero = () => {
           animate="show"
           className="w-full flex flex-col items-center mb-16 lg:mb-0 lg:items-start"
         >
-          <motion.div variants={item} className="bg-[#7C3AED] px-8 py-2 rounded-full mb-5">
+          <motion.div
+            variants={item}
+            className="bg-[#7C3AED] px-8 py-2 rounded-full mb-5"
+          >
             <p className="font-inter font-medium text-[12px] lg:text-[14px] text-white">
               Fast · Reliable · Scalable
             </p>
@@ -72,8 +86,11 @@ const Hero = () => {
             and visuals that convert visitors into customers.
           </motion.p>
 
-          <motion.div variants={item} className="flex flex-row gap-4 lg:gap-6 mb-8">
-            <Link href="/start-project">
+          <motion.div
+            variants={item}
+            className="flex flex-row gap-4 lg:gap-6 mb-8"
+          >
+            <Link href="/contact">
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.96 }}
@@ -83,7 +100,7 @@ const Hero = () => {
               </motion.button>
             </Link>
 
-            <Link href="/view-works">
+            <Link href="/#projects">
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.96 }}
@@ -98,7 +115,8 @@ const Hero = () => {
             variants={item}
             className="text-xs w-[80%] italic text-foreground/60 mb-12 text-center lg:text-start"
           >
-            * Get a free project estimate in under 24 hours. No commitment required.
+            * Get a free project estimate in under 24 hours. No commitment
+            required.
           </motion.p>
 
           <motion.div
@@ -106,7 +124,13 @@ const Hero = () => {
             className="flex flex-row xl:w-2xl items-center justify-center text-center lg:text-start mx-2 lg:mx-0 py-4 md:border-t border-black/10 gap-2 xl:gap-6 font-sans bg-gray-300/5 md:shadow-md lg:p-4 rounded-lg"
           >
             <div className="font-manrope flex flex-col lg:flex-row items-center gap-2 px-4 lg:px-0">
-              <Image src="/icons/project-launch.png" alt="Rapid Deployment" width={100} height={50} className="h-8 w-8" />
+              <Image
+                src="/icons/project-launch.png"
+                alt="Rapid Deployment"
+                width={100}
+                height={50}
+                className="h-8 w-8"
+              />
               <p className="text-xs lg:text-sm font-semibold text-foreground/60">
                 Rapid Deployment
               </p>
@@ -115,7 +139,13 @@ const Hero = () => {
             <div className="w-0.5 h-12 lg:h-6 bg-heroDivider/10"></div>
 
             <div className="flex flex-col lg:flex-row items-center gap-2">
-              <Image src="/icons/graphic-designer.png" alt="UIUX" width={100} height={50} className="h-8 w-8" />
+              <Image
+                src="/icons/graphic-designer.png"
+                alt="UIUX"
+                width={100}
+                height={50}
+                className="h-8 w-8"
+              />
               <p className="text-xs lg:text-sm font-semibold text-foreground/60">
                 Pixel-Perfect UI/UX
               </p>
@@ -124,7 +154,13 @@ const Hero = () => {
             <div className="w-0.5 h-12 lg:h-6 bg-heroDivider/10"></div>
 
             <div className="flex flex-col lg:flex-row items-center gap-2">
-              <Image src="/icons/speedometer.png" alt="PageSpeed" width={100} height={50} className="h-8 w-8" />
+              <Image
+                src="/icons/speedometer.png"
+                alt="PageSpeed"
+                width={100}
+                height={50}
+                className="h-8 w-8"
+              />
               <p className="text-xs lg:text-sm font-semibold text-foreground/60">
                 90+ PageSpeed Score
               </p>

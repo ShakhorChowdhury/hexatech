@@ -106,7 +106,7 @@ export default function PortfolioMasonry() {
   }, []);
 
   return (
-    <div className="mb-8 lg:mb-16 px-4 xl:px-0 py-24 bg-linear-to-b from-violet-50 to-violet-100 rounded-lg">
+    <div id="projects" className=" px-4 xl:px-0 py-24 bg-linear-to-b from-violet-200 to-violet-100 rounded-lg">
       <div className="flex container mx-auto flex-col items-start">
         
         {/* Section Header */}
@@ -117,13 +117,13 @@ export default function PortfolioMasonry() {
           transition={{ duration: 0.6 }}
           className="lg:flex items-center justify-center lg:gap-8 mb-16"
         >
-          <h2 className="font-sans font-semibold text-4xl xl:text-5xl text-slate-900 text-start mb-4">
+          <h2 className="font-sans font-semibold text-4xl xl:text-5xl text-black text-start mb-4">
             Featured Projects
           </h2>
 
           <div className="hidden lg:block h-12 w-0.5 bg-purple-500/50"></div>
 
-          <p className="text-start font-manrope tracking-wide text-base lg:text-lg text-black max-w-xl">
+          <p className="text-start font-manrope tracking-wide font-medium text-base lg:text-lg text-black max-w-xl">
             Explore our portfolio of innovative projects across web development,
             graphic design, and digital marketing.
           </p>

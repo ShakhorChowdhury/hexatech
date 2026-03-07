@@ -53,8 +53,20 @@ export default function Process() {
   return (
     <section
       ref={containerRef}
-      className="py-24 px-6 overflow-hidden mb-12 lg:mb-42"
+      className="relative py-12 px-6 overflow-hidden  xl:py-32 lg:min-h-screen items-center flex flex-col"
     >
+
+        <div
+    className="absolute inset-0 -z-10"
+    style={{
+      backgroundColor: "#ffffff",
+      opacity: 0.1,
+      backgroundSize: "20px 20px",
+      backgroundImage:
+        "repeating-linear-gradient(to right, #e390f7, #e390f7 1px, #ffffff 1px, #ffffff)",
+    }}
+  />
+
       <div className="container mx-auto flex flex-col items-center">
         <h2 className="text-base px-8 py-1 rounded-full bg-[#7C3AED] font-manrope font-normal mb-6 text-white text-center">
           How We Work

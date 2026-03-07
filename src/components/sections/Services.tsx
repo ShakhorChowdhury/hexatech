@@ -36,7 +36,7 @@ const services: Service[] = [
 
 export default function ServiceSection() {
   return (
-    <section className="overflow-x-hidden overflow-y-hidden py-26 relative flex px-6 md:px-12 lg:px-20 mb-16 bg-[#1C0333]">
+    <section className="overflow-x-hidden overflow-y-hidden py-26 relative flex px-6 md:px-12 lg:px-20  bg-[#1C0333]">
 
       {/* Background blobs */}
       <div className="absolute -top-10 z-0 -right-10 w-100 h-80 bg-purple-500/5 rounded-bl-full animate-float" />
